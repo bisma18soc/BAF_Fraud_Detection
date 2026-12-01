@@ -1,0 +1,25 @@
+DATASET INFORMATION
+
+Name:            Bank Account Fraud (BAF) Dataset Suite (NeurIPS 2022)
+File used:       Base.csv only (Variants I-V NOT used)
+Source:          https://www.kaggle.com/datasets/sgpjesus/bank-account-fraud-dataset-neurips-2022
+Original paper:  S. Jesus et al., "Turning the Tables: Biased, Imbalanced, Dynamic Tabular Datasets
+                 for ML Evaluation," NeurIPS 2022 Datasets and Benchmarks Track.
+                 https://arxiv.org/abs/2211.13358
+
+Size:            1,000,000 rows (bank account applications), 32 columns (31 features + 1 target)
+Target column:   fraud_bool (1 = fraudulent application, 0 = legitimate)
+Class balance:   11,029 fraud (1.103%) vs 988,971 legitimate (98.897%)
+Time:            8 months (column "month", 0-7); fraud rate ranges from 0.875% (month 2) to 1.475% (month 7)
+Feature types:   5 categorical (payment_type, employment_status, housing_status, source, device_os),
+                 6 binary (0/1), the rest numeric
+Missing values:  No empty cells, but negative values (e.g. -1) mean "missing" in 6 columns:
+                 prev_address_months_count, current_address_months_count, intended_balcon_amount,
+                 bank_months_count, session_length_in_minutes, device_distinct_emails_8w
+Constant column: device_fraud_count (same value in every row; dropped)
+Duplicates:      0
+Note:            The data is synthetic, generated from a real, anonymised bank dataset to protect privacy.
+                 Category values are coded (e.g. "AA", "BC").
+
+The dataset is NOT included in this folder because of its size (~200 MB).
+The notebook downloads it automatically with kagglehub.

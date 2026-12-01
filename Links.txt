@@ -1,0 +1,4 @@
+Dataset (Kaggle):           https://www.kaggle.com/datasets/sgpjesus/bank-account-fraud-dataset-neurips-2022
+Dataset paper (arXiv):      https://arxiv.org/abs/2211.13358
+Dataset (Google Drive):     https://drive.google.com/file/d/1tUCBSgt5-wKPDnpO7ijBZTgzWUPGaAyc/view?usp=drive_link
+
